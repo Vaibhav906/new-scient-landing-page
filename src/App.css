@@ -383,9 +383,12 @@ body {
 }
 
 .hero-meta {
-  margin-top: 12px;
+  margin: 0 0 4px;
+  font-family: 'Michroma', sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.24em;
+  color: rgba(249, 195, 21, 0.9);
   text-shadow: 0 2px 12px rgba(0, 0, 0, 1);
-  color: rgba(249, 195, 21, 0.95);
 }
 
 .scroll-cue {

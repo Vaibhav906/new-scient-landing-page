@@ -417,10 +417,10 @@ export default function ScrollytellingStage({ stageRef }) {
             <p className="hero-subtitle">
               Student Centre for Innovation in Engineering and Technology
             </p>
-            <span className="hero-meta">NIT TRICHY · OPEN 24/7</span>
           </div>
 
           <div ref={scrollCueRef} className="scroll-cue" aria-hidden="true">
+            <span className="hero-meta">NIT TRICHY · OPEN 24/7</span>
             <span className="scroll-cue-label">Scroll to disassemble</span>
             <span className="scroll-cue-line" />
           </div>
