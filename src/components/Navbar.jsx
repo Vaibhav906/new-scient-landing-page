@@ -75,13 +75,7 @@ export default function Navbar({ onNavigate }) {
         </nav>
 
         <div className="nav-actions">
-          <a
-            href="#contact"
-            className="nav-cta"
-            onClick={(e) => handleLinkClick(e, { href: '#contact', scrollProgress: null })}
-          >
-            <span>Join SCIEnT</span>
-          </a>
+          
 
           <button
             type="button"
@@ -107,13 +101,7 @@ export default function Navbar({ onNavigate }) {
             {item.label.replace(' ▾', '')}
           </a>
         ))}
-        <a
-          href="#contact"
-          className="nav-cta nav-mobile-cta"
-          onClick={(e) => handleLinkClick(e, { href: '#contact', scrollProgress: null })}
-        >
-          <span>Join SCIEnT</span>
-        </a>
+       
       </div>
     </header>
   );
