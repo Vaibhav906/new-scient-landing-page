@@ -2,6 +2,7 @@ import { useCallback, useRef } from 'react';
 import './App.css';
 import ContactSection from './components/ContactSection';
 import FaqSection from './components/FaqSection';
+import Footer from './components/Footer';
 import Navbar from './components/Navbar';
 import ScrollytellingStage from './components/ScrollytellingStage';
 
@@ -35,6 +36,7 @@ export default function App() {
         <FaqSection />
         <ContactSection />
       </main>
+      <Footer />
     </div>
   );
 }

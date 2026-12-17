@@ -200,10 +200,6 @@ export default function ContactSection() {
           </div>
         </div>
 
-        <footer className="site-footer">
-          <span>SCIEnT — Student Centre for Innovation in Engineering and Technology</span>
-          <span>National Institute of Technology, Tiruchirappalli · Since 2015</span>
-        </footer>
       </div>
     </section>
   );

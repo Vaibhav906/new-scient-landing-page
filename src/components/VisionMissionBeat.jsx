@@ -60,7 +60,6 @@ function GoldGlassCard({ eyebrow, title, points, side, cardRef }) {
         </div>
 
         <div className="vm-card-content">
-          <span className="vm-eyebrow">{eyebrow}</span>
           <h2 className="vm-title">{title}</h2>
           <ul className="vm-list">
             {points.map((point, idx) => (

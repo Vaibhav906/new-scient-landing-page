@@ -13,7 +13,6 @@ export default function FaqSection() {
       <div className="section-ambient-glow" aria-hidden="true" />
       <div className="section-shell">
         <header className="section-header">
-          <span className="section-eyebrow">INFORMATION</span>
           <h2 id="faq-heading" className="faq-heading">
             Frequently Asked Questions
           </h2>
